@@ -4,6 +4,8 @@ import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.GestureDescription
 import android.content.BroadcastReceiver
 import android.content.Context
+import org.json.JSONArray
+import org.json.JSONObject
 import android.content.Intent
 import android.content.IntentFilter
 import android.graphics.Color
@@ -251,7 +253,7 @@ class AutomationAccessibilityService : AccessibilityService() {
             when (event.action) {
                 android.view.MotionEvent.ACTION_DOWN -> { draggingStartX = overlayParams?.x ?: 0; draggingStartY = overlayParams?.y ?: 0; draggingRawX = event.rawX; draggingRawY = event.rawY; true }
                 android.view.MotionEvent.ACTION_MOVE -> { overlayParams?.let { it.x = (draggingStartX + event.rawX - draggingRawX).toInt(); it.y = (draggingStartY + event.rawY - draggingRawY).toInt(); windowManager?.updateViewLayout(root, it) }; true }
-                android.view.MotionEvent.ACTION_UP -> { FeaturePrefs.setOverlayPosition(this, overlayParams?.x?.let { it / resources.displayMetrics.density } ?: 12, overlayParams?.y?.let { it / resources.displayMetrics.density } ?: 180); true }
+                android.view.MotionEvent.ACTION_UP -> { FeaturePrefs.setOverlayPosition(this, overlayParams?.x?.let { (it / resources.displayMetrics.density).toInt() } ?: 12, overlayParams?.y?.let { (it / resources.displayMetrics.density).toInt() } ?: 180); true }
                 else -> true
             }
         }
