@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mcgg Automation by Jiu</string>
+    <string name="accessibility_service_label">Mcgg Automation by Jiu automation</string>
+    <string name="accessibility_disclosure">Mcgg Automation by Jiu uses Android Accessibility only to show an in-game control panel and perform taps or drags at coordinates entered by the user. Gestures are enabled only while Magic Chess Go Go is the foreground app. The service does not inspect screen content or transmit data.</string>
+</resources>

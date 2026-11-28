@@ -1,0 +1,1223 @@
+{
+  "schema": 1,
+  "database_id": "mcgg_s8_batch1",
+  "game": "Magic Chess Go Go",
+  "season": 8,
+  "database_version": "0.1.0-batch1",
+  "source_video": "Recording 2026-11-27 201129.mp4",
+  "source_video_duration_seconds": 85.77,
+  "source_video_resolution": [
+    1852,
+    1032
+  ],
+  "shop_slot_count": 5,
+  "shop_layout": {
+    "card_crop_px": [
+      270,
+      155,
+      465,
+      455
+    ],
+    "name_label_crop_px": [
+      270,
+      455,
+      465,
+      520
+    ],
+    "screen_resolution": [
+      1852,
+      1032
+    ]
+  },
+  "roster_heroes": 52,
+  "heroes_with_templates": 50,
+  "missing_template_heroes": [
+    "Erza",
+    "Popol"
+  ],
+  "template_count": 62,
+  "roster": [
+    {
+      "name": "Angela",
+      "cost": 1,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Cici",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Grock",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Jawhead",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Leo",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Uranus",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Vale",
+      "cost": 1,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Wendy",
+      "cost": 1,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Barbiel",
+      "cost": 2,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Bruno",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Harley",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Hylos",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Juvia",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Lapu-Lapu",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Masha",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Miya",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Selena",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Yi Sun-shin",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Zhuxin",
+      "cost": 2,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Aldous",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Edith",
+      "cost": 3,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Erza",
+      "cost": 3,
+      "template_count": 0,
+      "template_available": false
+    },
+    {
+      "name": "Helcurt",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Hilda",
+      "cost": 3,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Irithel",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Johnson",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Kadita",
+      "cost": 3,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Karina",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Kupa",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Mathilda",
+      "cost": 3,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Valir",
+      "cost": 3,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Argus",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Atlas",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Eudora",
+      "cost": 4,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Gray",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Kimmy",
+      "cost": 4,
+      "template_count": 3,
+      "template_available": true
+    },
+    {
+      "name": "Leomord",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Ling",
+      "cost": 4,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Lolita",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Lucy",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Pharsa",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Sora",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Yu Zhong",
+      "cost": 4,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Balmond",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Fanny",
+      "cost": 5,
+      "template_count": 2,
+      "template_available": true
+    },
+    {
+      "name": "Melissa",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Nana",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Natsu",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Popol",
+      "cost": 5,
+      "template_count": 0,
+      "template_available": false
+    },
+    {
+      "name": "Terizla",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Thamuz",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    },
+    {
+      "name": "Valentina",
+      "cost": 5,
+      "template_count": 1,
+      "template_available": true
+    }
+  ],
+  "templates": [
+    {
+      "id": "s8_angela_01",
+      "name": "Angela",
+      "cost": 1,
+      "file": "s8_angela_01.jpg",
+      "asset": "hero_templates/images/s8_angela_01.jpg",
+      "source_time_seconds": 12,
+      "source_slot": 3,
+      "label_ocr_raw": "Angela",
+      "label_ocr_confidence": 97.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 431.2,
+      "edge_density": 42.9
+    },
+    {
+      "id": "s8_angela_02",
+      "name": "Angela",
+      "cost": 1,
+      "file": "s8_angela_02.jpg",
+      "asset": "hero_templates/images/s8_angela_02.jpg",
+      "source_time_seconds": 76,
+      "source_slot": 3,
+      "label_ocr_raw": "Angela",
+      "label_ocr_confidence": 96.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 275.3,
+      "edge_density": 14.8
+    },
+    {
+      "id": "s8_cici_01",
+      "name": "Cici",
+      "cost": 1,
+      "file": "s8_cici_01.jpg",
+      "asset": "hero_templates/images/s8_cici_01.jpg",
+      "source_time_seconds": 11.0,
+      "source_slot": 4,
+      "label_ocr_raw": "Cici",
+      "label_ocr_confidence": 91.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 410.6,
+      "edge_density": 44.6
+    },
+    {
+      "id": "s8_grock_01",
+      "name": "Grock",
+      "cost": 1,
+      "file": "s8_grock_01.jpg",
+      "asset": "hero_templates/images/s8_grock_01.jpg",
+      "source_time_seconds": 80,
+      "source_slot": 1,
+      "label_ocr_raw": "Grock",
+      "label_ocr_confidence": 91.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 437.6,
+      "edge_density": 39.9
+    },
+    {
+      "id": "s8_jawhead_01",
+      "name": "Jawhead",
+      "cost": 1,
+      "file": "s8_jawhead_01.jpg",
+      "asset": "hero_templates/images/s8_jawhead_01.jpg",
+      "source_time_seconds": 47.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Jawhead",
+      "label_ocr_confidence": 93.2,
+      "name_match_score": 1.0,
+      "laplacian_variance": 427.4,
+      "edge_density": 38.8
+    },
+    {
+      "id": "s8_leo_01",
+      "name": "Leo",
+      "cost": 1,
+      "file": "s8_leo_01.jpg",
+      "asset": "hero_templates/images/s8_leo_01.jpg",
+      "source_time_seconds": 1.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Leo",
+      "label_ocr_confidence": 95.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 473.9,
+      "edge_density": 47.5
+    },
+    {
+      "id": "s8_uranus_01",
+      "name": "Uranus",
+      "cost": 1,
+      "file": "s8_uranus_01.jpg",
+      "asset": "hero_templates/images/s8_uranus_01.jpg",
+      "source_time_seconds": 14,
+      "source_slot": 1,
+      "label_ocr_raw": "Uranus",
+      "label_ocr_confidence": 96.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 448.8,
+      "edge_density": 35.6
+    },
+    {
+      "id": "s8_vale_01",
+      "name": "Vale",
+      "cost": 1,
+      "file": "s8_vale_01.jpg",
+      "asset": "hero_templates/images/s8_vale_01.jpg",
+      "source_time_seconds": 56,
+      "source_slot": 1,
+      "label_ocr_raw": "Vale",
+      "label_ocr_confidence": 96.3,
+      "name_match_score": 1.0,
+      "laplacian_variance": 379.3,
+      "edge_density": 43.6
+    },
+    {
+      "id": "s8_wendy_01",
+      "name": "Wendy",
+      "cost": 1,
+      "file": "s8_wendy_01.jpg",
+      "asset": "hero_templates/images/s8_wendy_01.jpg",
+      "source_time_seconds": 57.0,
+      "source_slot": 3,
+      "label_ocr_raw": "Wendy",
+      "label_ocr_confidence": 96.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 496.8,
+      "edge_density": 35.0
+    },
+    {
+      "id": "s8_wendy_02",
+      "name": "Wendy",
+      "cost": 1,
+      "file": "s8_wendy_02.jpg",
+      "asset": "hero_templates/images/s8_wendy_02.jpg",
+      "source_time_seconds": 2,
+      "source_slot": 2,
+      "label_ocr_raw": "Wendy",
+      "label_ocr_confidence": 96.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 477.9,
+      "edge_density": 35.6
+    },
+    {
+      "id": "s8_barbiel_01",
+      "name": "Barbiel",
+      "cost": 2,
+      "file": "s8_barbiel_01.jpg",
+      "asset": "hero_templates/images/s8_barbiel_01.jpg",
+      "source_time_seconds": 76,
+      "source_slot": 5,
+      "label_ocr_raw": "Barbiel_",
+      "label_ocr_confidence": 67.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 312.4,
+      "edge_density": 40.8
+    },
+    {
+      "id": "s8_barbiel_02",
+      "name": "Barbiel",
+      "cost": 2,
+      "file": "s8_barbiel_02.jpg",
+      "asset": "hero_templates/images/s8_barbiel_02.jpg",
+      "source_time_seconds": 21.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Barbiel",
+      "label_ocr_confidence": 16.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 283.9,
+      "edge_density": 41.1
+    },
+    {
+      "id": "s8_bruno_01",
+      "name": "Bruno",
+      "cost": 2,
+      "file": "s8_bruno_01.jpg",
+      "asset": "hero_templates/images/s8_bruno_01.jpg",
+      "source_time_seconds": 78,
+      "source_slot": 5,
+      "label_ocr_raw": "Bruno)",
+      "label_ocr_confidence": 69.1,
+      "name_match_score": 1.0,
+      "laplacian_variance": 380.2,
+      "edge_density": 33.5
+    },
+    {
+      "id": "s8_harley_01",
+      "name": "Harley",
+      "cost": 2,
+      "file": "s8_harley_01.jpg",
+      "asset": "hero_templates/images/s8_harley_01.jpg",
+      "source_time_seconds": 63.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Harley,",
+      "label_ocr_confidence": 94.4,
+      "name_match_score": 1.0,
+      "laplacian_variance": 367.1,
+      "edge_density": 42.9
+    },
+    {
+      "id": "s8_hylos_01",
+      "name": "Hylos",
+      "cost": 2,
+      "file": "s8_hylos_01.jpg",
+      "asset": "hero_templates/images/s8_hylos_01.jpg",
+      "source_time_seconds": 47.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Hylos",
+      "label_ocr_confidence": 92.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 415.9,
+      "edge_density": 41.4
+    },
+    {
+      "id": "s8_juvia_01",
+      "name": "Juvia",
+      "cost": 2,
+      "file": "s8_juvia_01.jpg",
+      "asset": "hero_templates/images/s8_juvia_01.jpg",
+      "source_time_seconds": 58,
+      "source_slot": 4,
+      "label_ocr_raw": "Juvia",
+      "label_ocr_confidence": 91.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 354.5,
+      "edge_density": 34.0
+    },
+    {
+      "id": "s8_lapu_lapu_01",
+      "name": "Lapu-Lapu",
+      "cost": 2,
+      "file": "s8_lapu_lapu_01.jpg",
+      "asset": "hero_templates/images/s8_lapu_lapu_01.jpg",
+      "source_time_seconds": 19.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Lapu-Lapu",
+      "label_ocr_confidence": 92.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 361.2,
+      "edge_density": 43.3
+    },
+    {
+      "id": "s8_masha_01",
+      "name": "Masha",
+      "cost": 2,
+      "file": "s8_masha_01.jpg",
+      "asset": "hero_templates/images/s8_masha_01.jpg",
+      "source_time_seconds": 75.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Masha",
+      "label_ocr_confidence": 96.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 376.9,
+      "edge_density": 43.1
+    },
+    {
+      "id": "s8_miya_01",
+      "name": "Miya",
+      "cost": 2,
+      "file": "s8_miya_01.jpg",
+      "asset": "hero_templates/images/s8_miya_01.jpg",
+      "source_time_seconds": 58,
+      "source_slot": 2,
+      "label_ocr_raw": "Miya",
+      "label_ocr_confidence": 96.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 217.3,
+      "edge_density": 38.1
+    },
+    {
+      "id": "s8_selena_01",
+      "name": "Selena",
+      "cost": 2,
+      "file": "s8_selena_01.jpg",
+      "asset": "hero_templates/images/s8_selena_01.jpg",
+      "source_time_seconds": 68,
+      "source_slot": 3,
+      "label_ocr_raw": "Selena",
+      "label_ocr_confidence": 96.1,
+      "name_match_score": 1.0,
+      "laplacian_variance": 285.1,
+      "edge_density": 40.0
+    },
+    {
+      "id": "s8_yi_sun_shin_01",
+      "name": "Yi Sun-shin",
+      "cost": 2,
+      "file": "s8_yi_sun_shin_01.jpg",
+      "asset": "hero_templates/images/s8_yi_sun_shin_01.jpg",
+      "source_time_seconds": 21.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Yi Sun-shin",
+      "label_ocr_confidence": 92.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 207.9,
+      "edge_density": 27.3
+    },
+    {
+      "id": "s8_zhuxin_01",
+      "name": "Zhuxin",
+      "cost": 2,
+      "file": "s8_zhuxin_01.jpg",
+      "asset": "hero_templates/images/s8_zhuxin_01.jpg",
+      "source_time_seconds": 32,
+      "source_slot": 1,
+      "label_ocr_raw": "Zhuxin",
+      "label_ocr_confidence": 92.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 295.1,
+      "edge_density": 44.6
+    },
+    {
+      "id": "s8_aldous_01",
+      "name": "Aldous",
+      "cost": 3,
+      "file": "s8_aldous_01.jpg",
+      "asset": "hero_templates/images/s8_aldous_01.jpg",
+      "source_time_seconds": 6,
+      "source_slot": 2,
+      "label_ocr_raw": "Aldous",
+      "label_ocr_confidence": 78.3,
+      "name_match_score": 1.0,
+      "laplacian_variance": 341.5,
+      "edge_density": 41.4
+    },
+    {
+      "id": "s8_edith_01",
+      "name": "Edith",
+      "cost": 3,
+      "file": "s8_edith_01.jpg",
+      "asset": "hero_templates/images/s8_edith_01.jpg",
+      "source_time_seconds": 25.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Edith)",
+      "label_ocr_confidence": 71.3,
+      "name_match_score": 1.0,
+      "laplacian_variance": 310.4,
+      "edge_density": 40.1
+    },
+    {
+      "id": "s8_edith_02",
+      "name": "Edith",
+      "cost": 3,
+      "file": "s8_edith_02.jpg",
+      "asset": "hero_templates/images/s8_edith_02.jpg",
+      "source_time_seconds": 73.0,
+      "source_slot": 3,
+      "label_ocr_raw": "Edith",
+      "label_ocr_confidence": 40.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 234.6,
+      "edge_density": 19.5
+    },
+    {
+      "id": "s8_helcurt_01",
+      "name": "Helcurt",
+      "cost": 3,
+      "file": "s8_helcurt_01.jpg",
+      "asset": "hero_templates/images/s8_helcurt_01.jpg",
+      "source_time_seconds": 28,
+      "source_slot": 1,
+      "label_ocr_raw": "Helcurt",
+      "label_ocr_confidence": 92.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 257.4,
+      "edge_density": 36.5
+    },
+    {
+      "id": "s8_hilda_01",
+      "name": "Hilda",
+      "cost": 3,
+      "file": "s8_hilda_01.jpg",
+      "asset": "hero_templates/images/s8_hilda_01.jpg",
+      "source_time_seconds": 3.0,
+      "source_slot": 5,
+      "label_ocr_raw": "4H Ida,",
+      "label_ocr_confidence": 42.5,
+      "name_match_score": 0.8,
+      "laplacian_variance": 438.6,
+      "edge_density": 48.0
+    },
+    {
+      "id": "s8_hilda_02",
+      "name": "Hilda",
+      "cost": 3,
+      "file": "s8_hilda_02.jpg",
+      "asset": "hero_templates/images/s8_hilda_02.jpg",
+      "source_time_seconds": 65.0,
+      "source_slot": 2,
+      "label_ocr_raw": "“Hilda",
+      "label_ocr_confidence": 38.1,
+      "name_match_score": 1.0,
+      "laplacian_variance": 180.4,
+      "edge_density": 18.1
+    },
+    {
+      "id": "s8_irithel_01",
+      "name": "Irithel",
+      "cost": 3,
+      "file": "s8_irithel_01.jpg",
+      "asset": "hero_templates/images/s8_irithel_01.jpg",
+      "source_time_seconds": 33.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Irithel",
+      "label_ocr_confidence": 66.3,
+      "name_match_score": 1.0,
+      "laplacian_variance": 500.1,
+      "edge_density": 48.1
+    },
+    {
+      "id": "s8_johnson_01",
+      "name": "Johnson",
+      "cost": 3,
+      "file": "s8_johnson_01.jpg",
+      "asset": "hero_templates/images/s8_johnson_01.jpg",
+      "source_time_seconds": 13.0,
+      "source_slot": 3,
+      "label_ocr_raw": "Johnson",
+      "label_ocr_confidence": 96.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 450.4,
+      "edge_density": 38.5
+    },
+    {
+      "id": "s8_kadita_01",
+      "name": "Kadita",
+      "cost": 3,
+      "file": "s8_kadita_01.jpg",
+      "asset": "hero_templates/images/s8_kadita_01.jpg",
+      "source_time_seconds": 78,
+      "source_slot": 1,
+      "label_ocr_raw": "Kadita",
+      "label_ocr_confidence": 52.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 425.0,
+      "edge_density": 43.1
+    },
+    {
+      "id": "s8_kadita_02",
+      "name": "Kadita",
+      "cost": 3,
+      "file": "s8_kadita_02.jpg",
+      "asset": "hero_templates/images/s8_kadita_02.jpg",
+      "source_time_seconds": 40,
+      "source_slot": 5,
+      "label_ocr_raw": "Kadita",
+      "label_ocr_confidence": 34.2,
+      "name_match_score": 1.0,
+      "laplacian_variance": 434.0,
+      "edge_density": 43.0
+    },
+    {
+      "id": "s8_karina_01",
+      "name": "Karina",
+      "cost": 3,
+      "file": "s8_karina_01.jpg",
+      "asset": "hero_templates/images/s8_karina_01.jpg",
+      "source_time_seconds": 56,
+      "source_slot": 3,
+      "label_ocr_raw": "Karina",
+      "label_ocr_confidence": 86.2,
+      "name_match_score": 1.0,
+      "laplacian_variance": 326.3,
+      "edge_density": 39.6
+    },
+    {
+      "id": "s8_kupa_01",
+      "name": "Kupa",
+      "cost": 3,
+      "file": "s8_kupa_01.jpg",
+      "asset": "hero_templates/images/s8_kupa_01.jpg",
+      "source_time_seconds": 85.0,
+      "source_slot": 4,
+      "label_ocr_raw": "_ ku pa",
+      "label_ocr_confidence": 65.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 402.8,
+      "edge_density": 48.7
+    },
+    {
+      "id": "s8_mathilda_01",
+      "name": "Mathilda",
+      "cost": 3,
+      "file": "s8_mathilda_01.jpg",
+      "asset": "hero_templates/images/s8_mathilda_01.jpg",
+      "source_time_seconds": 29.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Mathilda",
+      "label_ocr_confidence": 96.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 282.0,
+      "edge_density": 33.9
+    },
+    {
+      "id": "s8_mathilda_02",
+      "name": "Mathilda",
+      "cost": 3,
+      "file": "s8_mathilda_02.jpg",
+      "asset": "hero_templates/images/s8_mathilda_02.jpg",
+      "source_time_seconds": 11.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Mathilda",
+      "label_ocr_confidence": 96.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 242.9,
+      "edge_density": 32.8
+    },
+    {
+      "id": "s8_valir_01",
+      "name": "Valir",
+      "cost": 3,
+      "file": "s8_valir_01.jpg",
+      "asset": "hero_templates/images/s8_valir_01.jpg",
+      "source_time_seconds": 45.0,
+      "source_slot": 2,
+      "label_ocr_raw": "Valin",
+      "label_ocr_confidence": 53.0,
+      "name_match_score": 0.8,
+      "laplacian_variance": 407.8,
+      "edge_density": 34.7
+    },
+    {
+      "id": "s8_argus_01",
+      "name": "Argus",
+      "cost": 4,
+      "file": "s8_argus_01.jpg",
+      "asset": "hero_templates/images/s8_argus_01.jpg",
+      "source_time_seconds": 9.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Argus",
+      "label_ocr_confidence": 55.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 464.8,
+      "edge_density": 48.3
+    },
+    {
+      "id": "s8_atlas_01",
+      "name": "Atlas",
+      "cost": 4,
+      "file": "s8_atlas_01.jpg",
+      "asset": "hero_templates/images/s8_atlas_01.jpg",
+      "source_time_seconds": 68,
+      "source_slot": 2,
+      "label_ocr_raw": "Atlas)”",
+      "label_ocr_confidence": 43.9,
+      "name_match_score": 1.0,
+      "laplacian_variance": 257.3,
+      "edge_density": 35.5
+    },
+    {
+      "id": "s8_eudora_01",
+      "name": "Eudora",
+      "cost": 4,
+      "file": "s8_eudora_01.jpg",
+      "asset": "hero_templates/images/s8_eudora_01.jpg",
+      "source_time_seconds": 71.0,
+      "source_slot": 3,
+      "label_ocr_raw": "Eudora",
+      "label_ocr_confidence": 94.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 340.2,
+      "edge_density": 41.7
+    },
+    {
+      "id": "s8_eudora_02",
+      "name": "Eudora",
+      "cost": 4,
+      "file": "s8_eudora_02.jpg",
+      "asset": "hero_templates/images/s8_eudora_02.jpg",
+      "source_time_seconds": 25.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Eudora",
+      "label_ocr_confidence": 66.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 340.0,
+      "edge_density": 41.8
+    },
+    {
+      "id": "s8_gray_01",
+      "name": "Gray",
+      "cost": 4,
+      "file": "s8_gray_01.jpg",
+      "asset": "hero_templates/images/s8_gray_01.jpg",
+      "source_time_seconds": 10,
+      "source_slot": 5,
+      "label_ocr_raw": "Gray",
+      "label_ocr_confidence": 41.7,
+      "name_match_score": 1.0,
+      "laplacian_variance": 293.9,
+      "edge_density": 36.8
+    },
+    {
+      "id": "s8_kimmy_01",
+      "name": "Kimmy",
+      "cost": 4,
+      "file": "s8_kimmy_01.jpg",
+      "asset": "hero_templates/images/s8_kimmy_01.jpg",
+      "source_time_seconds": 71.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Kimmy,",
+      "label_ocr_confidence": 95.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 284.9,
+      "edge_density": 42.9
+    },
+    {
+      "id": "s8_kimmy_02",
+      "name": "Kimmy",
+      "cost": 4,
+      "file": "s8_kimmy_02.jpg",
+      "asset": "hero_templates/images/s8_kimmy_02.jpg",
+      "source_time_seconds": 69.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Kimmy,",
+      "label_ocr_confidence": 86.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 288.8,
+      "edge_density": 44.4
+    },
+    {
+      "id": "s8_kimmy_03",
+      "name": "Kimmy",
+      "cost": 4,
+      "file": "s8_kimmy_03.jpg",
+      "asset": "hero_templates/images/s8_kimmy_03.jpg",
+      "source_time_seconds": 5.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Kimmy,",
+      "label_ocr_confidence": 25.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 293.1,
+      "edge_density": 44.1
+    },
+    {
+      "id": "s8_leomord_01",
+      "name": "Leomord",
+      "cost": 4,
+      "file": "s8_leomord_01.jpg",
+      "asset": "hero_templates/images/s8_leomord_01.jpg",
+      "source_time_seconds": 80,
+      "source_slot": 2,
+      "label_ocr_raw": "ae Leomord",
+      "label_ocr_confidence": 47.2,
+      "name_match_score": 0.88,
+      "laplacian_variance": 374.0,
+      "edge_density": 50.2
+    },
+    {
+      "id": "s8_ling_01",
+      "name": "Ling",
+      "cost": 4,
+      "file": "s8_ling_01.jpg",
+      "asset": "hero_templates/images/s8_ling_01.jpg",
+      "source_time_seconds": 71.0,
+      "source_slot": 5,
+      "label_ocr_raw": "Ling)",
+      "label_ocr_confidence": 90.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 242.9,
+      "edge_density": 33.9
+    },
+    {
+      "id": "s8_ling_02",
+      "name": "Ling",
+      "cost": 4,
+      "file": "s8_ling_02.jpg",
+      "asset": "hero_templates/images/s8_ling_02.jpg",
+      "source_time_seconds": 8,
+      "source_slot": 2,
+      "label_ocr_raw": "ting",
+      "label_ocr_confidence": 49.4,
+      "name_match_score": 0.75,
+      "laplacian_variance": 231.9,
+      "edge_density": 33.8
+    },
+    {
+      "id": "s8_lolita_01",
+      "name": "Lolita",
+      "cost": 4,
+      "file": "s8_lolita_01.jpg",
+      "asset": "hero_templates/images/s8_lolita_01.jpg",
+      "source_time_seconds": 27.0,
+      "source_slot": 4,
+      "label_ocr_raw": "Wolita",
+      "label_ocr_confidence": 64.4,
+      "name_match_score": 0.83,
+      "laplacian_variance": 224.6,
+      "edge_density": 34.9
+    },
+    {
+      "id": "s8_lucy_01",
+      "name": "Lucy",
+      "cost": 4,
+      "file": "s8_lucy_01.jpg",
+      "asset": "hero_templates/images/s8_lucy_01.jpg",
+      "source_time_seconds": 83.0,
+      "source_slot": 2,
+      "label_ocr_raw": "lucy,",
+      "label_ocr_confidence": 41.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 342.8,
+      "edge_density": 39.1
+    },
+    {
+      "id": "s8_pharsa_01",
+      "name": "Pharsa",
+      "cost": 4,
+      "file": "s8_pharsa_01.jpg",
+      "asset": "hero_templates/images/s8_pharsa_01.jpg",
+      "source_time_seconds": 19.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Pharsa’",
+      "label_ocr_confidence": 80.1,
+      "name_match_score": 1.0,
+      "laplacian_variance": 276.6,
+      "edge_density": 41.1
+    },
+    {
+      "id": "s8_sora_01",
+      "name": "Sora",
+      "cost": 4,
+      "file": "s8_sora_01.jpg",
+      "asset": "hero_templates/images/s8_sora_01.jpg",
+      "source_time_seconds": 13.0,
+      "source_slot": 5,
+      "label_ocr_raw": "‘Sora’",
+      "label_ocr_confidence": 76.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 356.2,
+      "edge_density": 45.0
+    },
+    {
+      "id": "s8_yu_zhong_01",
+      "name": "Yu Zhong",
+      "cost": 4,
+      "file": "s8_yu_zhong_01.jpg",
+      "asset": "hero_templates/images/s8_yu_zhong_01.jpg",
+      "source_time_seconds": 33.0,
+      "source_slot": 5,
+      "label_ocr_raw": "YulZhong",
+      "label_ocr_confidence": 61.7,
+      "name_match_score": 0.93,
+      "laplacian_variance": 262.4,
+      "edge_density": 40.7
+    },
+    {
+      "id": "s8_balmond_01",
+      "name": "Balmond",
+      "cost": 5,
+      "file": "s8_balmond_01.jpg",
+      "asset": "hero_templates/images/s8_balmond_01.jpg",
+      "source_time_seconds": 62,
+      "source_slot": 5,
+      "label_ocr_raw": "Balmond",
+      "label_ocr_confidence": 91.1,
+      "name_match_score": 1.0,
+      "laplacian_variance": 422.8,
+      "edge_density": 40.3
+    },
+    {
+      "id": "s8_fanny_01",
+      "name": "Fanny",
+      "cost": 5,
+      "file": "s8_fanny_01.jpg",
+      "asset": "hero_templates/images/s8_fanny_01.jpg",
+      "source_time_seconds": 39.0,
+      "source_slot": 3,
+      "label_ocr_raw": "Fanny)",
+      "label_ocr_confidence": 54.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 410.3,
+      "edge_density": 41.9
+    },
+    {
+      "id": "s8_fanny_02",
+      "name": "Fanny",
+      "cost": 5,
+      "file": "s8_fanny_02.jpg",
+      "asset": "hero_templates/images/s8_fanny_02.jpg",
+      "source_time_seconds": 14,
+      "source_slot": 4,
+      "label_ocr_raw": "_Fan ny",
+      "label_ocr_confidence": 44.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 390.8,
+      "edge_density": 42.7
+    },
+    {
+      "id": "s8_melissa_01",
+      "name": "Melissa",
+      "cost": 5,
+      "file": "s8_melissa_01.jpg",
+      "asset": "hero_templates/images/s8_melissa_01.jpg",
+      "source_time_seconds": 11.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Melissa’",
+      "label_ocr_confidence": 82.6,
+      "name_match_score": 1.0,
+      "laplacian_variance": 469.9,
+      "edge_density": 43.0
+    },
+    {
+      "id": "s8_nana_01",
+      "name": "Nana",
+      "cost": 5,
+      "file": "s8_nana_01.jpg",
+      "asset": "hero_templates/images/s8_nana_01.jpg",
+      "source_time_seconds": 42,
+      "source_slot": 2,
+      "label_ocr_raw": "Nana",
+      "label_ocr_confidence": 46.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 397.4,
+      "edge_density": 45.4
+    },
+    {
+      "id": "s8_natsu_01",
+      "name": "Natsu",
+      "cost": 5,
+      "file": "s8_natsu_01.jpg",
+      "asset": "hero_templates/images/s8_natsu_01.jpg",
+      "source_time_seconds": 54,
+      "source_slot": 2,
+      "label_ocr_raw": "Natsu",
+      "label_ocr_confidence": 32.5,
+      "name_match_score": 1.0,
+      "laplacian_variance": 302.8,
+      "edge_density": 33.9
+    },
+    {
+      "id": "s8_terizla_01",
+      "name": "Terizla",
+      "cost": 5,
+      "file": "s8_terizla_01.jpg",
+      "asset": "hero_templates/images/s8_terizla_01.jpg",
+      "source_time_seconds": 72,
+      "source_slot": 5,
+      "label_ocr_raw": "Terizla’",
+      "label_ocr_confidence": 58.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 493.0,
+      "edge_density": 50.4
+    },
+    {
+      "id": "s8_thamuz_01",
+      "name": "Thamuz",
+      "cost": 5,
+      "file": "s8_thamuz_01.jpg",
+      "asset": "hero_templates/images/s8_thamuz_01.jpg",
+      "source_time_seconds": 9.0,
+      "source_slot": 1,
+      "label_ocr_raw": "Thamuz",
+      "label_ocr_confidence": 90.0,
+      "name_match_score": 1.0,
+      "laplacian_variance": 309.4,
+      "edge_density": 31.5
+    },
+    {
+      "id": "s8_valentina_01",
+      "name": "Valentina",
+      "cost": 5,
+      "file": "s8_valentina_01.jpg",
+      "asset": "hero_templates/images/s8_valentina_01.jpg",
+      "source_time_seconds": 20,
+      "source_slot": 2,
+      "label_ocr_raw": "Valentina",
+      "label_ocr_confidence": 96.8,
+      "name_match_score": 1.0,
+      "laplacian_variance": 312.0,
+      "edge_density": 34.9
+    }
+  ]
+}
